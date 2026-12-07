@@ -1,11 +1,11 @@
 # April 1, 2029: my 12-year-old Tamagotchi ends the world
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/erzav31/doomsday-tamagotchi/blob/main/LICENSE)
-[![make.fun entry](https://img.shields.io/badge/make.fun-entry-blue)](https://make.fun/c/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
-[![GitHub repo](https://img.shields.io/badge/GitHub-erzav31%2Fdoomsday--tamagotchi-blue)](https://github.com/erzav31/doomsday-tamagotchi)
+[![make.fun](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+[![rank](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/erzav31/doomsday-tamagotchi/rank.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+[![reward](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/erzav31/doomsday-tamagotchi/reward.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
 
 Entry for the make.fun competition **The End Is Nigh: Funniest Doomsday Prediction**
-([u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b](https://make.fun/c/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)).
+([u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)).
 
 ## The entry
 
